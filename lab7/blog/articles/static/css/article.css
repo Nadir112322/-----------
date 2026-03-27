@@ -1,0 +1,149 @@
+body {
+    background: #e6e6e6;
+    font-family: Tahoma, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+}
+
+.archive,
+.article {
+    width: 960px;
+    margin: 16px auto 30px auto;
+    background: #23c0aa;
+    padding: 20px 18px 24px 18px;
+    box-sizing: border-box;
+}
+
+.header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.header img {
+    display: block;
+    height: 52px;
+    width: auto;
+    margin: 0 auto;
+}
+
+.back-link {
+    position: absolute;
+    right: 0;
+    top: 12px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.one-post {
+    margin-bottom: 42px;
+    position: relative;
+    overflow: hidden;
+    padding: 12px 14px;
+    background: #23c0aa;
+}
+
+.one-post:last-child {
+    margin-bottom: 0;
+}
+
+.post-managment {
+    overflow: hidden;
+    margin-bottom: 14px;
+}
+
+.post-title {
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: bold;
+    float: left;
+}
+
+.post-title a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.fold-button {
+    float: right;
+    color: #ffffff;
+    text-decoration: underline;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.article-info {
+    overflow: hidden;
+    margin-bottom: 14px;
+    clear: both;
+}
+
+.article-author {
+    float: left;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.article-created-date {
+    float: right;
+    font-size: 14px;
+    font-style: italic;
+    color: #ffffff;
+}
+
+.article-text {
+    clear: both;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.45;
+    color: #ffffff;
+}
+
+.article h1 {
+    margin: 0 0 14px 0;
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+a {
+    color: #ffffff;
+}
+
+.one-post.folded .article-author {
+    display: none;
+}
+
+.one-post.folded .article-created-date {
+    display: none;
+}
+
+.one-post.folded .article-text {
+    display: none;
+}
+
+.one-post-shadow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000000;
+    opacity: 0;
+    z-index: 1;
+    display: block;
+    pointer-events: none;
+}
+
+.post-managment,
+.article-info,
+.article-text {
+    position: relative;
+    z-index: 2;
+}

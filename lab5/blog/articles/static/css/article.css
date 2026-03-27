@@ -1,0 +1,98 @@
+body {
+    background: #e6e6e6;
+    font-family: Tahoma, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #ffffff;
+}
+
+.archive,
+.article {
+    width: 960px;
+    margin: 16px auto 30px auto;
+    background: #23c0aa;
+    padding: 20px 18px 24px 18px;
+    box-sizing: border-box;
+}
+
+.header {
+    position: relative;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.header img {
+    display: block;
+    height: 52px;
+    width: auto;
+    margin: 0 auto;
+}
+
+.back-link {
+    position: absolute;
+    right: 0;
+    top: 12px;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.one-post {
+    margin-bottom: 42px;
+}
+
+.one-post:last-child {
+    margin-bottom: 0;
+}
+
+.post-title {
+    margin: 0 0 14px 0;
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.post-title a {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.article-info {
+    overflow: hidden;
+    margin-bottom: 14px;
+}
+
+.article-author {
+    float: left;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.article-created-date {
+    float: right;
+    font-size: 14px;
+    font-style: italic;
+    color: #ffffff;
+}
+
+.article-text {
+    clear: both;
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.45;
+    color: #ffffff;
+}
+
+.article h1 {
+    margin: 0 0 14px 0;
+    font-size: 28px;
+    line-height: 1.15;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+a {
+    color: #ffffff;
+}

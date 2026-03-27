@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Новая статья</title>
+    <link rel="stylesheet" href="/static/css/article.css">
+</head>
+<body>
+    <div class="article">
+        <div class="header">
+            <img src="/static/img/dpb-logo.png" alt="Django public blog">
+            <a href="/" class="back-link">Все статьи</a>
+        </div>
+
+        <h1>Новая статья</h1>
+
+        {% if error %}
+            <p style="color: #ffdddd; font-weight: bold;">{{ error }}</p>
+        {% endif %}
+
+        <form method="post">
+            {% csrf_token %}
+
+            <p>Название статьи:</p>
+            <p><input type="text" name="title" style="width: 100%; padding: 8px;"></p>
+
+            <p>Текст статьи:</p>
+            <p><textarea name="text" rows="10" style="width: 100%; padding: 8px;"></textarea></p>
+
+            <p><button type="submit">Сохранить</button></p>
+        </form>
+    </div>
+</body>
+</html>
